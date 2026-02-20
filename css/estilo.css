@@ -1,0 +1,161 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.cabecalho{
+    background-color: lightblue;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px
+}
+.link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    link-style: none;
+    gap: 20px;
+}
+.btnAvaliacao{
+    background-color: deeppink;
+    color: #fff;
+    border: none;
+    border-radius: 40px;
+    width: 189px;
+    height: 30px;
+}
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+    background-color: #bfb0da
+}
+.titulobanner{
+    color: deeppink;
+    font-size: 40px
+}
+.subtitulobanner{
+    font-weight: normal;
+    font-family: "Dubai light";
+    font-size: 20px;
+}
+.btnBanner{
+    background-color: deeppink;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 250px;
+}
+.cachorroBanner img{
+    width: 500px;
+}
+.BemVindo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+    gap: 80px;
+}
+.fundoTexto1,
+.fundoTexto2{
+    width: 50%;
+}
+.fundoTexto1 h4{
+    color: deeppink;
+}
+.beneficios{
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.fundoBeneficios{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+.beneficio1 img{
+    border-radius: 50%;
+    width: 100px;
+}
+.beneficio2 img{
+    border-radius: 50%;
+    width: 100px;
+}
+.beneficio3 img{
+    border-radius: 50%;
+    width: 100px;
+}
+.beneficio1,
+.beneficio2,
+.beneficio3{
+    color: deeppink;
+    text-align: center;
+}
+.tituloBeneficios{
+    color: deeppink;
+    font-size: 40px
+}
+.formulario{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.fundoFormularios{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    gap: 350px;
+}
+.avaliacao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+>fundoAvaliacao{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+}
+.avaliacao input{
+    width: 210px;
+    height: 20px;
+    border-radius: 15px;
+    border-color: #ceceece;
+    border-style: solid;
+    border-shadow:2px 3px 2px #cecece;
+}
+.btnAvaliacao{
+    background-color: deeppink;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 200px;
+    height: 30px;
+    margin-top: 20px
+}
+.rodape{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.logoZap{
+    height: 80px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
